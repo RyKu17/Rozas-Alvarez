@@ -88,12 +88,14 @@ const Navigation = {
     toggleMobileMenu() {
         this.mobileBtn.classList.toggle('active');
         this.navLinks.classList.toggle('active');
+        this.header.classList.toggle('menu-open');
         document.body.style.overflow = this.navLinks.classList.contains('active') ? 'hidden' : '';
     },
 
     closeMobileMenu() {
         if (this.mobileBtn) this.mobileBtn.classList.remove('active');
         if (this.navLinks) this.navLinks.classList.remove('active');
+        if (this.header) this.header.classList.remove('menu-open');
         document.body.style.overflow = '';
     }
 };
